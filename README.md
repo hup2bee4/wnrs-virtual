@@ -14,18 +14,6 @@ A minimalist, theme-accurate web version of **We're Not Really Strangers** built
   - **Synced Room:** Create a 4-letter Room Code so friends on separate devices share the exact same deck and see cards flip live over peer-to-peer WebRTC (or locally across tabs).
 - **Late-Night Mood:** Toggle dark-room ambiance from the top right.
 
-## Running Locally
-You can open `index.html` directly in any browser (just double-click it!), or run a local server if you prefer:
-
-```bash
-npx serve .
-```
-
-## Hosting Free to Play with Friends Anywhere
-This is a 100% static site (no backend or build step needed). You can deploy it in seconds on:
-- **GitHub Pages**
-- **Netlify Drop** (drag and drop this folder)
-- **Vercel / Cloudflare Pages**
 
 ## Customizing Cards
 Edit `cards.js` to add, remove, or tweak questions, wildcards, or editions.
