@@ -122,23 +122,11 @@ button {
   gap: 36px;
 }
 
-.warning-tag {
-  margin: 0;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  opacity: 0.82;
-  padding: 6px 14px;
-  border: 1px solid rgba(255, 253, 249, 0.32);
-  border-radius: var(--radius-pill);
-}
-
 .cover-brand {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
 }
 
 .cover-title {
@@ -149,16 +137,6 @@ button {
   letter-spacing: -0.035em;
   text-transform: uppercase;
   text-wrap: balance;
-}
-
-.cover-subtitle {
-  margin: 0;
-  max-width: 380px;
-  font-size: 0.98rem;
-  line-height: 1.5;
-  font-weight: 400;
-  color: rgba(255, 253, 249, 0.84);
-  min-height: 3em;
 }
 
 .edition-picker {

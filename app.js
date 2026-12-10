@@ -54,7 +54,6 @@ let audioCtx = null;
 const el = {
   coverView: document.getElementById("cover-view"),
   tableView: document.getElementById("table-view"),
-  coverTagline: document.getElementById("cover-edition-tagline"),
   editionPills: Array.from(document.querySelectorAll(".edition-pill")),
   btnStartGame: document.getElementById("btn-start-game"),
   btnCoverRoom: document.getElementById("btn-cover-room"),
@@ -397,8 +396,6 @@ function showTableView() {
 }
 
 function syncEditionCoverPills() {
-  const ed = EDITIONS[state.edition];
-  el.coverTagline.textContent = ed.tagline;
   el.editionPills.forEach((pill) => {
     const active = pill.dataset.edition === state.edition;
     pill.classList.toggle("active", active);
